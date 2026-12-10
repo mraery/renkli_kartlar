@@ -50,7 +50,7 @@ Renkli Kartlar, öğrencilerin ve profesyonellerin sınavlara (YKS, KPSS, DGS, L
 ## 📱 Android APK İndirme
 
 En güncel sürüm APK dosyasını doğrudan indirip kurabilirsiniz:
-- **Doğrudan İndirme:** [`apks/renkli_kartlar.apk`](apks/renkli_kartlar.apk)
+- **Doğrudan İndirme:** [Releases sayfasından en son APK](https://github.com/mraery/renkli_kartlar/releases/latest)
 - **GitHub Sürümleri:** [Releases v2.0.0](https://github.com/mraery/renkli_kartlar/releases)
 
 ---
